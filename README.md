@@ -1,9 +1,7 @@
 ## 👩🏻‍💻 Hi there, I'm Ni Wayan Sutianingsih
 
 ### About Me
-Hello everyone, my name is **Ni Wayan Sutianingsih**, an Informatics Engineering student specializing in Computer Science.
-
-My interested in **Web Development** and **User Interface/User Experience (UI/UX) Design**, backed by fundamental knowledge and logic (HTML, CSS, C++).
+Hello everyone, my name is **Ni Wayan Sutianingsih**, an Informatics Engineering student specializing in Computer Science. My interested in **Web Development** and **User Interface/User Experience (UI/UX) Design**, backed by fundamental knowledge and logic (HTML, CSS, C++).
 
 * **Major**: Informatics Engineering
 * **Study Program**: Computer Science
